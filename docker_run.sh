@@ -1,0 +1,1 @@
+docker run -it --rm --name otus --volume=/home/shumachkovaa/ai_projects/volume:/home/volume --volume=/usr/local/cuda:/usr/local/cuda -p 8789:8789 --gpus all otus-cv-cuda:1.0.0 

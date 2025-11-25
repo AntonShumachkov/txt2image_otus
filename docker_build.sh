@@ -1,0 +1,1 @@
+docker build -t otus-cv-cuda:1.0.0 .
